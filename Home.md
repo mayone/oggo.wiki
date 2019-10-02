@@ -3,7 +3,7 @@
 
 ## TODO
 - Rule
-    - [ ] Gomoku
+    - [x] Gomoku
     - [ ] Go
 - Board
     - [ ] Draw board and lines
